@@ -2,7 +2,9 @@
 
 Galería de ejercicios de un curso de diseño web para practicar cómo dar movimiento y efectos visuales a cajas con CSS. Cada caja representa un efecto distinto que se activa principalmente al pasar el puntero por encima.
 
-El enlace a la demostración que figuraba originalmente en el repositorio es [Efectos y animaciones para cajas](https://fabiannorbertoescobar.github.io/Efectos-Animacions-Cajas-CSS/); su disponibilidad no está verificada.
+🔗 **Demo en vivo:** <https://fabiannorbertoescobar.github.io/css-animations-transitions-ejercicios/>
+
+El sitio se publica con GitHub Pages (ver [Despliegue](#despliegue)).
 
 ## Tecnologías
 
@@ -85,6 +87,19 @@ Luego abrí `http://localhost:8000/`. Para probar la copia de `docs/`, abrí `ht
 ```
 
 Los archivos de `docs/` son copias de los de la raíz, no se generan automáticamente. Si modificás la galería y querés mantener ambas versiones iguales, actualizá las dos. `monospace.json` menciona `npm run dev`, pero el repositorio no incluye un `package.json` ni define ese comando; usá las opciones de ejecución indicadas arriba.
+
+## Despliegue
+
+El sitio está publicado con GitHub Pages desde la rama `main`, carpeta `/docs` (Settings → Pages → *Deploy from a branch*). Cada push a `main` que modifique `docs/` dispara una nueva publicación, que puede tardar un par de minutos.
+
+Para actualizar la demo:
+
+```bash
+cp index.html styles.css docs/
+git add . && git commit -m "Actualiza galería" && git push
+```
+
+Si el enlace de la demo no responde, revisá el estado del último despliegue en la pestaña *Actions* del repositorio.
 
 ## Consideraciones
 
